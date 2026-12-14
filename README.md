@@ -177,25 +177,28 @@ An academic prototype designed to verify packaged commodity declarations against
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulkrsah04&bg_color=0d1117&color=38bdf8&line=2563eb&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
+<img src="https://gitshine.com/graph?username=rahulkrsah04&bg_color=0d1117&color=38bdf8&line=2563eb&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
 
 </div>
 
+
 ---
+
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=rahulkrsah04&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub Trophies"/>
+<img src="https://gitshine.com/trophy?username=rahulkrsah04&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub Trophies"/>
 
 </div>
-
 ---
+
 
 ## 🤝 Let's Collaborate
 
