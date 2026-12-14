@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0F766E,100:2563EB&height=230&section=header&text=RAHUL%20KUMAR&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Python%20Developer&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Rahul Kumar Banner"/>
@@ -259,4 +258,4 @@ If you enjoy building things and learning new technologies, let's connect!
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0F766E,100:020617&height=130&section=footer" width="100%" alt="Footer Banner"/>
 
 </div>
-```
+
